@@ -1,0 +1,6 @@
+[project]
+name = "cadence-scraper"
+version = "4.20"
+
+[tool.setuptools.packages.find]
+exclude = ["in", "out"]

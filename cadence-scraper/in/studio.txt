@@ -1,24 +1,33 @@
-$1,673
-1ba, 569 sq ft, Unit 0508 - Avail Aug 20
+$1,498
+1ba, 553 sq ft, Unit 0814 - Avail Today
 Schedule Tour
-$1,933
-1ba, 569 sq ft, Unit 1308 - Avail Today
+$1,503
+1ba, 569 sq ft, Unit 0906 - Avail Today
 Schedule Tour
-$1,723
-1ba, 553 sq ft, Unit 0714 - Avail Aug 24
+$1,503
+1ba, 569 sq ft, Unit 0908 - Avail Today
 Schedule Tour
-$1,703
-1ba, 569 sq ft, Unit 0706 - Avail Sep 3
+$1,518
+1ba, 569 sq ft, Unit 1004 - Avail Today
+Schedule Tour
+$1,548
+1ba, 569 sq ft, Unit 1208 - Avail Today
+Schedule Tour
+$1,558
+1ba, 553 sq ft, Unit 1214 - Avail Today
+Schedule Tour
+$1,693
+1ba, 616 sq ft, Unit 1313 - Avail Today
+Schedule Tour
+$1,693
+1ba, 616 sq ft, Unit 1315 - Avail Today
 Schedule Tour
 $1,823
-1ba, 569 sq ft, Unit 1004 - Avail Sep 5
-Schedule Tour
-$1,793
-1ba, 569 sq ft, Unit 0906 - Avail Sep 8
+1ba, 822 sq ft, Unit 0828 - Avail Today
 Schedule Tour
 $1,883
-1ba, 569 sq ft, Unit 1208 - Avail Sep 8
+1ba, 822 sq ft, Unit 1228 - Avail Today
 Schedule Tour
-$2,033
-1ba, 616 sq ft, Unit 0915 - Avail Oct 5
+$1,838
+1ba, 822 sq ft, Unit 0928 - Avail Mar 7
 Schedule Tour
